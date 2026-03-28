@@ -1,0 +1,6 @@
+.svn/
+db/
+*.sql
+*.zip
+node_modules/
+.env

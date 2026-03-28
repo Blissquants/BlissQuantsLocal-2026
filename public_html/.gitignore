@@ -1,0 +1,41 @@
+# System files
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vs/
+.svn/
+
+# Node / PHP
+vendor/
+node_modules/
+
+# Executables
+*.exe
+
+# Archives
+*.zip
+*.rar
+
+# Logs
+*.log
+
+# Env
+.env
+
+dist/
+build/
+*.log
+*.zip
+.svn/
+.vs/
+*.sql
+*.zip
+*.rar
+*.exe
+Thumbs.db
+Desktop.ini
+vendor/
+node_modules/
+database_backup_bliss_vol_all.sql
+db/
